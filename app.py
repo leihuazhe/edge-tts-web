@@ -67,7 +67,8 @@ class TTSRequest(BaseModel):
             "zh-CN-XiaoyiNeural", "zh-CN-YunyangNeural", "zh-CN-XiaochenNeural",
             "zh-CN-XiaohanNeural", "zh-CN-XiaomengNeural", "zh-CN-XiaomoNeural",
             "zh-CN-XiaoqiuNeural", "zh-CN-XiaoruiNeural", "zh-CN-XiaoshuangNeural",
-            "zh-CN-XiaoxuanNeural", "zh-CN-XiaoyanNeural", "zh-CN-XiaozhenNeural"
+            "zh-CN-XiaoxuanNeural", "zh-CN-XiaoyanNeural", "zh-CN-XiaozhenNeural",
+            "ja-JP-KeitaNeural","ja-JP-NanamiNeural"
         ]
         if v not in valid_voices:
             raise ValueError(f"无效的声音选择: {v}")
@@ -185,7 +186,8 @@ async def text_to_speech(
             "zh-CN-XiaoyiNeural", "zh-CN-YunyangNeural", "zh-CN-XiaochenNeural",
             "zh-CN-XiaohanNeural", "zh-CN-XiaomengNeural", "zh-CN-XiaomoNeural",
             "zh-CN-XiaoqiuNeural", "zh-CN-XiaoruiNeural", "zh-CN-XiaoshuangNeural",
-            "zh-CN-XiaoxuanNeural", "zh-CN-XiaoyanNeural", "zh-CN-XiaozhenNeural"
+            "zh-CN-XiaoxuanNeural", "zh-CN-XiaoyanNeural", "zh-CN-XiaozhenNeural",
+            "ja-JP-KeitaNeural","ja-JP-NanamiNeural"
         ]
         if voice not in valid_voices:
             logger.error(f"无效的声音选择: {voice}")
@@ -256,27 +258,31 @@ async def get_voices():
         # 获取所有可用的声音
         all_voices = await edge_tts.list_voices()
         logger.info(f"Raw voice data: {all_voices[0] if all_voices else 'No voices found'}")  # 打印第一个声音的数据结构
-        
+#         logger.info(f"Raw voice data: {all_voices if all_voices else 'No voices found'}")  # 打印第一个声音的数据结构
+
         # 筛选中文声音并添加友好描述
         voice_descriptions = {
             "zh-CN-XiaoxiaoNeural": "小筱 - 清新自然的女声",
             "zh-CN-YunxiNeural": "云溪 - 阳光男声",
             "zh-CN-YunjianNeural": "云剑 - 专业播音男声",
             "zh-CN-XiaoyiNeural": "小艺 - 温柔女声",
-            "zh-CN-YunyangNeural": "云扬 - 专业新闻男声"
+            "zh-CN-YunyangNeural": "云扬 - 专业新闻男声",
+            "ja-JP-KeitaNeural": "日本語 - 男声",
+            "ja-JP-NanamiNeural": "日本語 - 女声"
         }
 
         # 过滤中文声音并格式化返回数据
         voices = []
         for voice in all_voices:
             try:
-                if voice.get("Locale", "").startswith("zh-"):  # 使用get方法安全获取Locale
-                    voice_name = voice.get("ShortName")  # 使用get方法安全获取ShortName
+                if voice.get("Locale", "").startswith("ja-"):
+                    voice_name = voice.get("ShortName")
                     if voice_name and voice_name in voice_descriptions:
                         voices.append({
                             "name": voice_name,
                             "description": voice_descriptions[voice_name],
-                            "language": voice.get("Locale", "zh-CN"),
+#                             "language": voice.get("Locale", "zh-CN"),
+                            "language": voice.get("Locale", "ja-JP"),
                             "gender": "Female" if "female" in voice.get("Name", "").lower() else "Male",
                             "style_list": voice.get("StyleList", [])
                         })

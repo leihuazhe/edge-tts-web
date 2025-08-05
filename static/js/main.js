@@ -20,7 +20,9 @@ const voiceDescriptions = {
     'zh-CN-XiaoshuangNeural': '小双 - 青春活力的女声',
     'zh-CN-XiaoxuanNeural': '小轩 - 温和儒雅的女声',
     'zh-CN-XiaoyanNeural': '小妍 - 优雅大方的女声',
-    'zh-CN-XiaozhenNeural': '小甄 - 知性成熟的女声'
+    'zh-CN-XiaozhenNeural': '小甄 - 知性成熟的女声',
+    'ja-JP-KeitaNeural': '日本語 - 男声',
+    'ja-JP-NanamiNeural': '日本語 - 女声'
 };
 
 // 更新剩余字符数
@@ -319,6 +321,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const convertBtn = document.querySelector('.convert-button');
     if (convertBtn) {
         convertBtn.addEventListener('click', convertToSpeech);
+    }
+
+    const convertBtn2 = document.querySelector('.main-convert-button');
+    if (convertBtn2) {
+        convertBtn2.addEventListener('click', convertToSpeech);
     }
 
     // 初始化字符计数

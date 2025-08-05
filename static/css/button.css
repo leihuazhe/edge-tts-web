@@ -1,0 +1,27 @@
+.main-convert-button-container {
+    margin-top: 12px;
+    padding: 0 8px; /* 两侧内边距，防止按钮贴边 */
+}
+
+.main-convert-button {
+    width: 100%; /* 宽度撑满容器 */
+    max-width: 600px; /* 最大宽度限制，避免太宽 */
+    height: 48px; /* 高度固定，易点击 */
+    /*background-color: #4CAF50; !* 绿色背景 *!*/
+    background-color: #4361EE; /* 绿色背景 */
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px; /* 圆角 */
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+    transition: background-color 0.3s ease;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.main-convert-button:hover {
+    background-color: #45a049;
+}
