@@ -91,3 +91,55 @@
 2025-08-05 12:09:21,062 - app - INFO - Raw voice data: {'Name': 'Microsoft Server Speech Text to Speech Voice (af-ZA, AdriNeural)', 'ShortName': 'af-ZA-AdriNeural', 'Gender': 'Female', 'Locale': 'af-ZA', 'SuggestedCodec': 'audio-24khz-48kbitrate-mono-mp3', 'FriendlyName': 'Microsoft Adri Online (Natural) - Afrikaans (South Africa)', 'Status': 'GA', 'VoiceTag': {'ContentCategories': ['General'], 'VoicePersonalities': ['Friendly', 'Positive']}}
 2025-08-05 12:09:21,808 - app - INFO - Raw voice data: {'Name': 'Microsoft Server Speech Text to Speech Voice (af-ZA, AdriNeural)', 'ShortName': 'af-ZA-AdriNeural', 'Gender': 'Female', 'Locale': 'af-ZA', 'SuggestedCodec': 'audio-24khz-48kbitrate-mono-mp3', 'FriendlyName': 'Microsoft Adri Online (Natural) - Afrikaans (South Africa)', 'Status': 'GA', 'VoiceTag': {'ContentCategories': ['General'], 'VoicePersonalities': ['Friendly', 'Positive']}}
 2025-08-05 12:09:22,454 - app - INFO - Raw voice data: {'Name': 'Microsoft Server Speech Text to Speech Voice (af-ZA, AdriNeural)', 'ShortName': 'af-ZA-AdriNeural', 'Gender': 'Female', 'Locale': 'af-ZA', 'SuggestedCodec': 'audio-24khz-48kbitrate-mono-mp3', 'FriendlyName': 'Microsoft Adri Online (Natural) - Afrikaans (South Africa)', 'Status': 'GA', 'VoiceTag': {'ContentCategories': ['General'], 'VoicePersonalities': ['Friendly', 'Positive']}}
+2025-08-05 12:11:08,723 - app - INFO - Raw voice data: {'Name': 'Microsoft Server Speech Text to Speech Voice (af-ZA, AdriNeural)', 'ShortName': 'af-ZA-AdriNeural', 'Gender': 'Female', 'Locale': 'af-ZA', 'SuggestedCodec': 'audio-24khz-48kbitrate-mono-mp3', 'FriendlyName': 'Microsoft Adri Online (Natural) - Afrikaans (South Africa)', 'Status': 'GA', 'VoiceTag': {'ContentCategories': ['General'], 'VoicePersonalities': ['Friendly', 'Positive']}}
+2025-08-05 12:11:11,063 - app - INFO - 收到TTS请求:
+2025-08-05 12:11:11,063 - app - INFO - - 文本: まだ仮なんですが、来月の出張は大阪になりそうです...
+2025-08-05 12:11:11,063 - app - INFO - - 声音: ja-JP-NanamiNeural
+2025-08-05 12:11:11,063 - app - INFO - - 字幕: False
+2025-08-05 12:11:11,063 - app - INFO - - 语速: 1.0
+2025-08-05 12:11:11,063 - app - INFO - - 音调: 1.0
+2025-08-05 12:11:11,064 - app - INFO - 音频文件路径: static/audio/20250805_121111_guest.mp3
+2025-08-05 12:11:11,064 - root - INFO - 转换参数: {'text': 'まだ仮なんですが、来月の出張は大阪になりそうです', 'voice': 'ja-JP-NanamiNeural', 'rate': '+0%', 'pitch': '+0Hz'}
+2025-08-05 12:11:11,504 - app - INFO - TTS转换成功
+2025-08-05 12:11:11,504 - app - INFO - 响应数据: {'status': 'success', 'audio_url': '/static/audio/20250805_121111_guest.mp3'}
+2025-08-05 12:14:05,490 - app - INFO - Raw voice data: {'Name': 'Microsoft Server Speech Text to Speech Voice (af-ZA, AdriNeural)', 'ShortName': 'af-ZA-AdriNeural', 'Gender': 'Female', 'Locale': 'af-ZA', 'SuggestedCodec': 'audio-24khz-48kbitrate-mono-mp3', 'FriendlyName': 'Microsoft Adri Online (Natural) - Afrikaans (South Africa)', 'Status': 'GA', 'VoiceTag': {'ContentCategories': ['General'], 'VoicePersonalities': ['Friendly', 'Positive']}}
+2025-08-05 12:14:17,077 - app - INFO - 收到TTS请求:
+2025-08-05 12:14:17,077 - app - INFO - - 文本: まだ仮なんですが、来月の出張は大阪になりそうです...
+2025-08-05 12:14:17,077 - app - INFO - - 声音: ja-JP-NanamiNeural
+2025-08-05 12:14:17,077 - app - INFO - - 字幕: False
+2025-08-05 12:14:17,077 - app - INFO - - 语速: 1.0
+2025-08-05 12:14:17,077 - app - INFO - - 音调: 1.7
+2025-08-05 12:14:17,078 - app - INFO - 音频文件路径: static/audio/20250805_121417_guest.mp3
+2025-08-05 12:14:17,078 - root - INFO - 转换参数: {'text': 'まだ仮なんですが、来月の出張は大阪になりそうです', 'voice': 'ja-JP-NanamiNeural', 'rate': '+0%', 'pitch': '+35Hz'}
+2025-08-05 12:14:17,680 - app - INFO - TTS转换成功
+2025-08-05 12:14:17,680 - app - INFO - 响应数据: {'status': 'success', 'audio_url': '/static/audio/20250805_121417_guest.mp3'}
+2025-08-05 12:14:26,820 - app - INFO - 收到TTS请求:
+2025-08-05 12:14:26,820 - app - INFO - - 文本: まだ仮なんですが、来月の出張は大阪になりそうです...
+2025-08-05 12:14:26,821 - app - INFO - - 声音: ja-JP-NanamiNeural
+2025-08-05 12:14:26,821 - app - INFO - - 字幕: False
+2025-08-05 12:14:26,821 - app - INFO - - 语速: 2.0
+2025-08-05 12:14:26,821 - app - INFO - - 音调: 1.1
+2025-08-05 12:14:26,821 - app - INFO - 音频文件路径: static/audio/20250805_121426_guest.mp3
+2025-08-05 12:14:26,821 - root - INFO - 转换参数: {'text': 'まだ仮なんですが、来月の出張は大阪になりそうです', 'voice': 'ja-JP-NanamiNeural', 'rate': '+100%', 'pitch': '+5Hz'}
+2025-08-05 12:14:27,151 - app - INFO - TTS转换成功
+2025-08-05 12:14:27,152 - app - INFO - 响应数据: {'status': 'success', 'audio_url': '/static/audio/20250805_121426_guest.mp3'}
+2025-08-05 12:14:33,647 - app - INFO - 收到TTS请求:
+2025-08-05 12:14:33,647 - app - INFO - - 文本: まだ仮なんですが、来月の出張は大阪になりそうです...
+2025-08-05 12:14:33,648 - app - INFO - - 声音: ja-JP-NanamiNeural
+2025-08-05 12:14:33,648 - app - INFO - - 字幕: False
+2025-08-05 12:14:33,648 - app - INFO - - 语速: 1.0
+2025-08-05 12:14:33,648 - app - INFO - - 音调: 0.5
+2025-08-05 12:14:33,648 - app - INFO - 音频文件路径: static/audio/20250805_121433_guest.mp3
+2025-08-05 12:14:33,648 - root - INFO - 转换参数: {'text': 'まだ仮なんですが、来月の出張は大阪になりそうです', 'voice': 'ja-JP-NanamiNeural', 'rate': '+0%', 'pitch': '-25Hz'}
+2025-08-05 12:14:34,147 - app - INFO - TTS转换成功
+2025-08-05 12:14:34,147 - app - INFO - 响应数据: {'status': 'success', 'audio_url': '/static/audio/20250805_121433_guest.mp3'}
+2025-08-05 12:14:39,356 - app - INFO - 收到TTS请求:
+2025-08-05 12:14:39,358 - app - INFO - - 文本: まだ仮なんですが、来月の出張は大阪になりそうです...
+2025-08-05 12:14:39,358 - app - INFO - - 声音: ja-JP-NanamiNeural
+2025-08-05 12:14:39,358 - app - INFO - - 字幕: False
+2025-08-05 12:14:39,358 - app - INFO - - 语速: 1.0
+2025-08-05 12:14:39,358 - app - INFO - - 音调: 1.0
+2025-08-05 12:14:39,359 - app - INFO - 音频文件路径: static/audio/20250805_121439_guest.mp3
+2025-08-05 12:14:39,359 - root - INFO - 转换参数: {'text': 'まだ仮なんですが、来月の出張は大阪になりそうです', 'voice': 'ja-JP-NanamiNeural', 'rate': '+0%', 'pitch': '+0Hz'}
+2025-08-05 12:14:39,641 - app - INFO - TTS转换成功
+2025-08-05 12:14:39,641 - app - INFO - 响应数据: {'status': 'success', 'audio_url': '/static/audio/20250805_121439_guest.mp3'}

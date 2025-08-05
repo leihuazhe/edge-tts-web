@@ -290,7 +290,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // 初始化文本
 function initText() {
     const textInput = document.getElementById('textInput');
-    const defaultText = "欢迎使用文本转语音服务！\n\n这是一段示例文本，您可以在这里输入任何想要转换的中文内容。我们提供多种专业的配音选择，可以生成自然流畅的语音。\n\n您还可以选择生成字幕，方便用于视频���作。";
+    const defaultText = "まだ仮なんですが、来月の出張は大阪になりそうです";
     textInput.value = defaultText;
     updateRemainingChars();
 }

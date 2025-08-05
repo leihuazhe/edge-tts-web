@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>文本转语音</title>
+    <title>Text to Speech</title>
     <link rel="stylesheet" href="/static/css/main.css">
     <link rel="stylesheet" href="/static/css/header.css">
     <link rel="stylesheet" href="/static/css/text-editor.css">
@@ -100,7 +100,7 @@
 <!--                    <span id="voiceDescription">小晓 - 温柔甜美的女声</span>-->
 <!--                </div>-->
                 <div class="text-editor" style="width: 100%;">
-                    <textarea id="textInput" placeholder="TexttoSpeech.im 是一款实用的免费工具，可将文字转换为语音"></textarea>
+                    <textarea id="textInput" placeholder=""></textarea>
                     <div class="editor-buttons">
                         <button class="init-button" id="initText" title="初始化文本">
                             <svg class="icon" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2">
@@ -121,7 +121,7 @@
                 
                 <div class="voice-controls">
                     <div class="control-group">
-                        <label for="speed">语速</label>
+                        <label for="speed">Speed</label>
                         <div class="range-control">
                             <input type="range" id="speed" min="0.5" max="2" step="0.1" value="1.0" oninput="console.log('Speed input:', this.value)">
                             <div class="range-value-container">
@@ -130,7 +130,7 @@
                         </div>
                     </div>
                     <div class="control-group">
-                        <label for="pitch">音调</label>
+                        <label for="pitch">Pitch</label>
                         <div class="range-control">
                             <input type="range" id="pitch" min="0.5" max="2" step="0.1" value="1.0" oninput="console.log('Pitch input:', this.value)">
                             <div class="range-value-container">
@@ -141,7 +141,7 @@
                 </div>
 
                 <div class="main-convert-button-container">
-                    <button class="main-convert-button" onclick="startTextToSpeech()">🔊 转换为语音</button>
+                    <button class="main-convert-button">🔊 Convert to Speech</button>
                 </div>
 
                 <div class="audio-controls" style="display: none;">
@@ -154,7 +154,7 @@
                                     <path d="M7 10l5 5 5-5"></path>
                                     <path d="M12 15V3"></path>
                                 </svg>
-                                <span>下载音频</span>
+                                <span>Download Audio</span>
                             </button>
                             <button class="download-button action-button subtitle-button" style="display: none;">
                                 <svg class="icon" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2">
@@ -162,7 +162,7 @@
                                     <path d="M7 10l5 5 5-5"></path>
                                     <path d="M12 15V3"></path>
                                 </svg>
-                                <span>下载字幕</span>
+                                <span>Download Subtitles</span>
                             </button>
                         </div>
                     </div>
@@ -172,25 +172,25 @@
 
             <div class="voice-selector-section">
                 <div class="language-selector">
-                    <label>语言</label>
+                    <label>Language</label>
                     <select>
                         <option>日本語</option>
                     </select>
                 </div>
 
                 <div class="voice-options">
-                    <label>选择声音</label>
+                    <label>Select Voice</label>
                     <div class="voice-list" id="voiceList"></div>
                 </div>
 
                 <div class="subtitle-option">
                     <label class="checkbox-label">
                         <input type="checkbox" id="subtitleCheckbox">
-                        <span>生成字幕</span>
+                        <span>Generate Subtitles</span>
                     </label>
                 </div>
 
-                <button class="convert-button">转换为语音</button>
+                <button class="convert-button">Convert to Speech</button>
             </div>
         </div>
     </main>
